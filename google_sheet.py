@@ -17,13 +17,53 @@ def save_to_google_sheet(question, answer):
 
     client = gspread.authorize(credentials)
 
-    sheet = client.open("AI Customer Support Logs").sheet1
+    sheet = client.open(
+        "AI Customer Support Logs"
+    ).sheet1
+
+    # ----------------------------------------------------------
+    # Detect whether answer came from Knowledge Base or Web Search
+    # ----------------------------------------------------------
+
+    rag_used = "Yes"
+    web_search_used = "No"
+    source = "Knowledge Base"
+
+    not_found_keywords = [
+        "did not contain",
+        "not found",
+        "additional web research",
+        "unable to find",
+        "no relevant information"
+    ]
+
+    if any(
+        keyword.lower() in answer.lower()
+        for keyword in not_found_keywords
+    ):
+
+        source = "Web Search"
+        rag_used = "No"
+        web_search_used = "Yes"
+
+    # ----------------------------------------------------------
+    # Save Row
+    # ----------------------------------------------------------
 
     sheet.append_row([
+
         datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+
         question,
+
         answer,
-        "AI Customer Support Bot"
+
+        source,
+
+        rag_used,
+
+        web_search_used
+
     ])
 
-    print("Saved to Google Sheet successfully!")
+    print("✅ Saved to Google Sheet successfully!")

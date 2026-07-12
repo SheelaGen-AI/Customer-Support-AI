@@ -43,3 +43,8 @@ downloads/
 build/
 dist/
 *.egg-info/
+
+# FAISS Index
+knowledge_base/faiss_index/
+*.faiss
+*.pkl

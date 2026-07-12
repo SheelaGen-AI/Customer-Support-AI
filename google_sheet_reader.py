@@ -1,4 +1,5 @@
 import gspread
+import streamlit as st
 from google.oauth2.service_account import Credentials
 
 
@@ -6,6 +7,7 @@ from google.oauth2.service_account import Credentials
 # Google Authentication
 # ==========================================================
 
+@st.cache_resource
 def get_sheet():
 
     scopes = [
@@ -50,6 +52,7 @@ def read_google_sheet():
 # Used by Chat History
 # ==========================================================
 
+@st.cache_data(ttl=60)
 def read_recent_history(limit=10):
 
     sheet = get_sheet()

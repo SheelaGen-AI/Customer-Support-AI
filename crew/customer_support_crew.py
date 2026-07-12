@@ -2,6 +2,7 @@ from crewai import Crew, Process
 
 from crew.agents import create_agents
 from crew.tasks import create_tasks
+from google_sheet import save_to_google_sheet
 
 
 def run_customer_support(question):
@@ -61,6 +62,15 @@ def run_customer_support(question):
         print("\nAnswer found in Knowledge Base.")
         print("-" * 50)
 
+        # -------------------------------------------------------
+        # Save to Google Sheet
+        # -------------------------------------------------------
+
+        save_to_google_sheet(
+            question,
+            kb_answer
+        )
+
         return kb_answer
 
     # -------------------------------------------------------
@@ -94,5 +104,16 @@ def run_customer_support(question):
 
     print("\nCustomer Support Crew Completed")
     print("-" * 50)
+
+    # -------------------------------------------------------
+    # Save to Google Sheet
+    # -------------------------------------------------------
+
+    final_answer = str(final_result)
+
+    save_to_google_sheet(
+        question,
+        final_answer
+    )
 
     return final_result
