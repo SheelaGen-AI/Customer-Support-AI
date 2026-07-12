@@ -1,0 +1,605 @@
+/* ==========================================================
+   SHEELA TECHNOLOGY PRIVATE LIMITED
+   Enterprise AI Customer Support Portal
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================================
+   GLOBAL
+========================================================== */
+
+html,
+body,
+[class*="css"]{
+
+    font-family:'Inter',sans-serif;
+
+}
+
+.stApp{
+
+    background:#F4F7FC;
+
+}
+
+
+/* ==========================================================
+   HIDE STREAMLIT DEFAULT MENU
+========================================================== */
+
+#MainMenu{
+
+    visibility:hidden;
+
+}
+
+footer{
+
+    visibility:hidden;
+
+}
+
+header{
+
+    visibility:hidden;
+
+}
+
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+[data-testid="stSidebar"]{
+
+    background:#081B3A;
+
+    border-right:1px solid #1D3E73;
+
+}
+
+[data-testid="stSidebar"] *{
+
+    color:white;
+
+}
+
+[data-testid="stSidebar"] img{
+
+    display:block;
+
+    margin:auto;
+
+    border-radius:16px;
+
+}
+
+[data-testid="stSidebar"] hr{
+
+    border-color:#244A80;
+
+}
+
+
+/* ==========================================================
+   SIDEBAR HEADINGS
+========================================================== */
+
+[data-testid="stSidebar"] .stCaption{
+
+    color:#AFC7F8;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+}
+
+
+/* ==========================================================
+   SIDEBAR BUTTONS
+========================================================== */
+
+[data-testid="stSidebar"] .stButton>button{
+
+    width:100%;
+
+    height:55px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    transition:.25s;
+
+}
+
+[data-testid="stSidebar"] .stButton>button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.header-card{
+
+    background:white;
+
+    padding:6px 18px;
+
+    border-radius:14px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.06);
+
+    margin-bottom:4px;
+
+}
+
+/* ==========================================================
+   QUICK ACTION TITLE
+========================================================== */
+
+h2{
+
+    color:#0F172A;
+
+    font-weight:700;
+
+}
+
+
+/* ==========================================================
+   QUICK ACTION BUTTONS
+========================================================== */
+
+/* ==========================================================
+   QUICK ACTION BUTTONS
+========================================================== */
+
+div[data-testid="stHorizontalBlock"] .stButton > button{
+
+    background:#2563EB !important;
+
+    color:white !important;
+
+    border:none !important;
+
+    border-radius:12px !important;
+
+    height:60px !important;
+
+    min-height:60px !important;
+
+    padding:6px 10px !important;
+
+    transition:.2s;
+
+    box-shadow:0 4px 12px rgba(37,99,235,.25);
+
+}
+
+div[data-testid="stHorizontalBlock"] .stButton > button:hover{
+
+    background:#1D4ED8 !important;
+
+    transform:translateY(-2px);
+
+}
+
+/* Button text */
+
+div[data-testid="stHorizontalBlock"] .stButton p{
+
+    margin:0 !important;
+
+    font-size:16px !important;
+
+    font-weight:600 !important;
+
+    line-height:1.2 !important;
+
+    color:white !important;
+
+}
+
+/* ==========================================================
+   CHAT CONTAINER
+========================================================== */
+
+.chat-container{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.08);
+
+}
+
+
+/* ==========================================================
+   USER MESSAGE
+========================================================== */
+
+.user-message{
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:16px;
+
+}
+
+
+/* ==========================================================
+   AI MESSAGE
+========================================================== */
+
+.ai-message{
+
+    background:#EEF4FF;
+
+    color:#111827;
+
+    padding:15px;
+
+    border-radius:16px;
+
+}
+
+
+/* ==========================================================
+   INPUTS
+========================================================== */
+
+textarea{
+
+    border-radius:12px !important;
+
+}
+
+input{
+
+    border-radius:12px !important;
+
+}
+
+
+/* ==========================================================
+   ALERTS
+========================================================== */
+
+[data-testid="stAlert"]{
+
+    border-radius:12px;
+
+}
+
+
+/* ==========================================================
+   DIVIDER
+========================================================== */
+
+hr{
+
+    border-color:#E2E8F0;
+
+}
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.footer{
+
+    text-align:center;
+
+    color:#64748B;
+
+    font-size:14px;
+
+    margin-top:30px;
+
+}
+
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F4F7FC;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+
+/* ==========================================================
+   IMAGES
+========================================================== */
+
+img{
+
+    border-radius:14px;
+
+}
+
+
+/* ==========================================================
+   TYPOGRAPHY
+========================================================== */
+
+h1{
+
+    color:#0F172A;
+
+    font-weight:700;
+
+}
+
+h3{
+
+    color:#2563EB;
+
+    font-weight:600;
+
+}
+
+p{
+
+    color:#475569;
+
+}
+
+/* ==========================================================
+   CHAT HEADER
+========================================================== */
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.header-title{
+
+    margin-top:0;
+
+    margin-bottom:0;
+
+}
+
+.header-title h1{
+
+    margin:0;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    line-height:1.1;
+
+}
+
+.header-title p{
+
+    margin-top:2px;
+
+    font-size:13px;
+
+    margin-bottom:0;
+
+}
+
+
+/* Online Status */
+
+div[data-testid="stAlert"]{
+
+    padding:10px 12px !important;
+
+    border-radius:12px !important;
+
+    font-size:15px !important;
+
+}
+
+
+/* Divider */
+
+hr{
+
+    margin-top:6px !important;
+
+    margin-bottom:8px !important;
+
+}
+
+/* ==========================================================
+   CHAT WINDOW
+========================================================== */
+
+.chat-window-title{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+    margin-top:12px;
+
+    margin-bottom:10px;
+
+}
+
+/* Chat Input Box */
+
+[data-testid="stChatInput"]{
+
+    border:2px solid #2563EB !important;
+
+    border-radius:16px !important;
+
+    background:#FFFFFF !important;
+
+    padding:8px !important;
+
+    box-shadow:0 6px 16px rgba(37,99,235,.12);
+
+}
+/* ==========================================================
+   ENTERPRISE DASHBOARD
+========================================================== */
+
+.dashboard-title{
+
+    font-size:17px;
+
+    font-weight:700;
+
+    margin-top:2px;
+
+    margin-bottom:4px;
+
+}
+.dashboard-card{
+
+    background:#FFFFFF;
+
+    border-left:3px solid #2563EB;
+
+    border-radius:12px;
+
+    padding:10px 8px;
+
+    min-height:90px;
+
+    max-height:90px;
+
+    text-align:center;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+    transition:.25s;
+
+    margin-bottom:18px;
+
+    overflow:hidden;
+
+}
+.dashboard-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 24px rgba(37,99,235,.18);
+
+}
+
+.dashboard-icon{
+
+    font-size:18px;
+
+    margin-bottom:1px;
+
+    line-height:1;
+
+}
+
+.dashboard-value{
+
+    font-size:21px;
+
+    font-weight:700;
+
+    color:#2563EB;
+
+    line-height:1.1;
+
+    margin-bottom:2px;
+
+}
+
+.dashboard-label{
+
+    font-size:11px;
+
+    font-weight:600;
+
+    color:#64748B;
+
+    line-height:1;
+
+    margin-top:1px;
+
+}
+/* ==========================================================
+   DOWNLOAD BUTTON
+========================================================== */
+
+[data-testid="stSidebar"] .stDownloadButton > button{
+
+    background:#2563EB !important;
+
+    color:white !important;
+
+    border:none !important;
+
+    border-radius:14px !important;
+
+    font-size:18px !important;
+
+    font-weight:600 !important;
+
+    height:56px !important;
+
+    width:100% !important;
+
+    transition:0.3s !important;
+
+    box-shadow:0 4px 12px rgba(37,99,235,.25) !important;
+
+}
+
+[data-testid="stSidebar"] .stDownloadButton > button:hover{
+
+    background:#1D4ED8 !important;
+
+    color:white !important;
+
+}

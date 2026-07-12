@@ -1,0 +1,30 @@
+Electronics Retail Company Product Catalog
+
+Smartphones
+- Nova X10
+- Nova X10 Pro
+- Nova Lite 5G
+
+Laptops
+- UltraBook 14
+- UltraBook 16 Pro
+- Gaming Beast G7
+
+Tablets
+- SmartTab 10
+- SmartTab Pro 12
+
+Smartwatches
+- SmartWatch Active
+- SmartWatch Pro
+
+Earbuds
+- AirSound Lite
+- AirSound Pro
+
+Accessories
+- USB-C Chargers
+- Wireless Chargers
+- Power Banks
+- Bluetooth Keyboards
+- Laptop Bags
